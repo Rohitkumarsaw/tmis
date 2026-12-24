@@ -17,7 +17,7 @@ window.SCHOOL_DATA = {
     curriculumNote: "CBSE Pattern", // Verified affiliation ke bina 'CBSE-affiliated' na likhein
     udise: "10364102782",
     registrationNumberPoster: "237152220251125133110",
-    address: "Bokhra (Biju Bigha), Rasulpura Road, Nawada, Bihar - 805122",
+    address: "Bokhra (Biju Bigha), Rasalpura Road, Nawada, Bihar - 805122",
     city: "Nawada, Bihar",
     pin: "805122",
     phonePrimary: "6287234007",
@@ -25,7 +25,7 @@ window.SCHOOL_DATA = {
     whatsappNumber: "916287234007", // Country code ke saath (bina + ke)
     email: "", // Official email confirm hone par yahan dalein
     officeTimings: "To be confirmed by the school office",
-    mapUrl: "https://www.google.com/maps/search/?api=1&query=Bokhra+Rasulpura+Road+Nawada+Bihar+805122",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=Bokhra+Rasalpura+Road+Nawada+Bihar+805122",
     logoPath: "assets/images/logo.jpg", // Jab original logo mil jaye
     copyrightYear: "2026"
   },
@@ -149,7 +149,7 @@ window.SCHOOL_DATA = {
       title: "Transportation Facility",
       image: "assets/images/facility-transport.jpg",
       description:
-        "Convenient school transport serving nearby areas around Bokhra (Biju Bigha), Rasulpura Road, and Nawada to support timely and safe arrival for students.",
+        "Convenient school transport serving nearby areas around Bokhra (Biju Bigha), Rasalpura Road, and Nawada to support timely and safe arrival for students.",
       note: "Contact the school office for current pickup points, routes, and transport fee details."
     }
   ],
@@ -273,7 +273,7 @@ window.SCHOOL_DATA = {
       date: "Session 2027-28",
       title: "Admissions Open for Academic Session 2027-28",
       summary:
-        "Enquiries are now open for admission from Nursery to Class VIII for the upcoming academic session 2027-28. Parents may submit an online enquiry or visit the school office on Rasulpura Road, Bokhra (Biju Bigha), Nawada.",
+        "Enquiries are now open for admission from Nursery to Class VIII for the upcoming academic session 2027-28. Parents may submit an online enquiry or visit the school office on Rasalpura Road, Bokhra (Biju Bigha), Nawada.",
       attachment: "", // e.g. "assets/docs/admission-2027.pdf"
       link: "admissions.html",
       linkText: "Go to Admissions →"
