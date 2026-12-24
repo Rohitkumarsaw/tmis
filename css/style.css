@@ -50,3 +50,34 @@ h1, h2, h3, h4, .font-serif-display {
   box-shadow: 0 12px 28px rgba(20, 44, 76, 0.1);
   border-color: var(--gold);
 }
+
+
+
+
+
+
+/* All Automation Center Watermark (30% Opacity) */
+
+.aa-center-watermark {
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  bottom: auto !important;
+  right: auto !important;
+  transform: translate(-50%, -50%) !important;
+  z-index: 9999 !important;
+  pointer-events: none !important;
+  user-select: none !important;
+  padding: 14px 36px;
+  border-radius: 9999px;
+  background: rgba(20, 20, 20, 0.55);
+  color: #ffffff;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: clamp(28px, 6vw, 68px);
+  font-weight: 800;
+  letter-spacing: 1px;
+  white-space: nowrap;
+  opacity: 0.30;
+  line-height: 1.1;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
