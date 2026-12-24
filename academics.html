@@ -325,5 +325,47 @@
 
   <script src="js/data.js"></script>
   <script src="js/main.js"></script>
+
+<script>
+(function() {
+  const pages = [
+    "index.html",
+    "about.html",
+    "leadership.html",
+    "academics.html",
+    "facilities.html",
+    "gallery.html",
+    "admissions.html",
+    "notices.html",
+    "mandatory-disclosure.html",
+    "contact.html"
+  ];
+  const current = window.location.pathname.split("/").pop() || "index.html";
+  const idx = pages.indexOf(current);
+  if (idx === -1) return;
+
+  let startX = 0, startY = 0;
+  document.addEventListener("touchstart", (e) => {
+    startX = e.changedTouches[0].screenX;
+    startY = e.changedTouches[0].screenY;
+  }, { passive: true });
+
+  document.addEventListener("touchend", (e) => {
+    // Ignore swipes inside horizontal sliders/tables/iframes
+    if (e.target.closest("iframe, table, input, textarea, select")) return;
+    const dx = e.changedTouches[0].screenX - startX;
+    const dy = e.changedTouches[0].screenY - startY;
+    // Trigger only on clear horizontal swipe (> 90px) and not vertical scroll
+    if (Math.abs(dx) > 90 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+      if (dx < 0 && idx < pages.length - 1) {
+        window.location.href = pages[idx + 1]; // Left swipe -> Next page
+      } else if (dx > 0 && idx > 0) {
+        window.location.href = pages[idx - 1]; // Right swipe -> Previous page
+      }
+    }
+  }, { passive: true });
+})();
+</script>
+
 </body>
 </html>
